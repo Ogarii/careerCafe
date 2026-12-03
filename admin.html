@@ -1440,8 +1440,8 @@
                 </div>
                 <div class="table-wrap">
                     <table>
-                        <thead><tr><th>Title</th><th>Slug</th><th>Level</th><th>Duration</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead>
-                        <tbody id="coursesTable"><tr class="loading-row"><td colspan="7"><i class="fas fa-spinner fa-spin"></i> Loading...</td></tr></tbody>
+                        <thead><tr><th>Title</th><th>Slug</th><th>Level</th><th>Duration</th><th>Format</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead>
+                        <tbody id="coursesTable"><tr class="loading-row"><td colspan="8"><i class="fas fa-spinner fa-spin"></i> Loading...</td></tr></tbody>
                     </table>
                 </div>
             </div>
@@ -1746,6 +1746,7 @@
                     </select>
                 </div>
                 <div class="form-group"><label>Duration</label><input type="text" id="courseDuration" placeholder="e.g. 6 weeks"></div>
+                <div class="form-group"><label>Format</label><input type="text" id="courseFormat" list="courseFormatOptions" placeholder="e.g. Self-paced"><datalist id="courseFormatOptions"><option value="Self-paced"><option value="Live online"><option value="In-person"><option value="Hybrid"><option value="Cohort-based"></datalist></div>
                 <div class="form-group"><label>Price (KES)</label><input type="number" id="coursePrice" placeholder="0"></div>
                 <div class="form-group"><label>Free?</label>
                     <select id="courseIsFree">
@@ -2437,7 +2438,7 @@ function closeModal(id) {
         document.getElementById('eventFileInput').value = '';
         if (eventQuill) eventQuill.setContents([]);
     }
-    if (id === 'courseModal') document.getElementById('courseId').value = '';
+    if (id === 'courseModal') { document.getElementById('courseId').value = ''; document.getElementById('courseFormat').value = ''; }
     if (id === 'teamModal') {
         document.getElementById('teamId').value = '';
         document.getElementById('teamName').value = '';
@@ -2795,6 +2796,7 @@ async function loadCourses() {
                 <td data-label="Slug"><code style="font-size:0.78rem;color:#888;">${c.slug}</code></td>
                 <td data-label="Level">${c.level || '—'}</td>
                 <td data-label="Duration">${c.duration || '—'}</td>
+                <td data-label="Format">${c.format || '—'}</td>
                 <td data-label="Price">${c.isFree ? '<span class="badge badge-published">Free</span>' : (c.price ? `KES ${c.price}` : '—')}</td>
                 <td data-label="Status">${statusBadge(c.published)}</td>
                 <td data-actions="true" style="display:flex;gap:6px;">
@@ -2802,8 +2804,8 @@ async function loadCourses() {
                     <button class="btn btn-danger btn-sm" onclick="deleteItem('courses', ${c.id}, loadCourses)"><i class="fas fa-trash"></i></button>
                 </td>
             </tr>`).join('')
-        : `<tr><td colspan="7" style="text-align:center;padding:32px;color:#aaa;">No courses yet.</td></tr>`;
-    } catch { tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#aaa;padding:24px;">Failed to load.</td></tr>`; }
+        : `<tr><td colspan="8" style="text-align:center;padding:32px;color:#aaa;">No courses yet.</td></tr>`;
+    } catch { tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:#aaa;padding:24px;">Failed to load.</td></tr>`; }
 }
 
 function editCourse(c) {
@@ -2816,6 +2818,7 @@ function editCourse(c) {
     document.getElementById('courseContent').value = c.content || '';
     document.getElementById('courseLevel').value = c.level || '';
     document.getElementById('courseDuration').value = c.duration || '';
+    document.getElementById('courseFormat').value = c.format || '';
     document.getElementById('coursePrice').value = c.price || '';
     document.getElementById('courseIsFree').value = String(c.isFree);
     document.getElementById('courseEnrollUrl').value = c.enrollmentUrl || '';
@@ -2834,6 +2837,7 @@ async function saveCourse() {
         content: document.getElementById('courseContent').value,
         level: document.getElementById('courseLevel').value,
         duration: document.getElementById('courseDuration').value,
+        format: document.getElementById('courseFormat').value,
         price: document.getElementById('coursePrice').value || null,
         isFree: document.getElementById('courseIsFree').value === 'true',
         enrollmentUrl: document.getElementById('courseEnrollUrl').value,

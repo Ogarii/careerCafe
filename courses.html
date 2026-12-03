@@ -3,186 +3,196 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Courses - Career Cafe</title>
+    <title>Courses | Career Café Africa</title>
+    <meta name="description" content="Practical courses and career programmes from Career Café Africa. Compare duration, format and price, then enrol.">
     <link rel="icon" type="image/png" href="careerLogoNew.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="mobile-nav.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="brand.css">
+    <link rel="stylesheet" href="courses.css">
 </head>
-<body>
+<body class="cp">
     <nav class="navbar">
         <div class="container">
             <a href="index.html" class="nav-logo">
-                <img src="careerLogoNew.png" alt="Career Cafe Logo" class="logo-icon">
+                <img src="careerLogoNew.png" alt="Career Café Logo" class="logo-icon">
                 <span class="brand-wordmark">
-                    <strong>Career Cafe</strong>
-                    <span>Courses</span>
+                    <strong>Career Café</strong>
+                    <span>Africa</span>
                 </span>
             </a>
-            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation">
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-controls="nav-menu" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#team">Team</a></li>
+                <li><a href="future-of-work-africa.html">Future of Work</a></li>
+                <li><a href="https://careercafe.co.ke/africa-future-work-reset.html" target="_blank" rel="noopener">Masterclass</a></li>
                 <li><a href="index.html#solution">Services</a></li>
-                <li><a href="index.html#events">Events</a></li>
-                <li><a href="articles.html">Articles</a></li>
-                <li><a href="courses.html" class="active">Courses</a></li>
-                <li><a href="index.html#gallery">Gallery</a></li>
+                <li class="nav-dropdown"><a href="index.html#articles" aria-haspopup="true" aria-expanded="false">Publications</a><ul class="nav-submenu"><li><a href="articles.html">Articles</a></li><li><a href="index.html#events">Events</a></li><li><a href="index.html#gallery">Gallery</a></li></ul></li>
+                <li><a href="index.html#partners">Partners</a></li>
+                <li><a href="courses.html" class="active" aria-current="page">Courses</a></li>
                 <li><a href="index.html#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
-    <header class="hero hero-courses">
-        <div class="hero-background"></div>
-        <div class="container">
-            <div class="hero-shell">
-                <span class="hero-eyebrow"><i class="fas fa-graduation-cap"></i> Career Cafe Courses</span>
-                <h1 class="hero-title">Learn what moves your work forward.</h1>
-                <p class="hero-description">Practical, self-paced learning experiences for professionals, students, founders, and teams building with more clarity.</p>
-                <div class="hero-actions">
-                    <a href="#catalog" class="btn btn-primary"><i class="fas fa-book-open"></i> Browse Catalog</a>
-                    <a href="index.html#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Request A Course</a>
-                </div>
-                <p class="hero-note"><i class="fas fa-circle-check"></i> Structured for busy learners who need useful skills, not filler.</p>
+    <header class="cp-header">
+        <div class="container cp-header-inner">
+            <div>
+                <p class="cp-kicker">Courses &amp; programmes</p>
+                <h1>Practical learning for every stage of your career.</h1>
+                <p class="cp-lede">Short, focused courses on the skills that move careers and teams forward. Compare duration, format and price, then enrol when you are ready.</p>
+            </div>
+            <div class="cp-header-actions">
+                <a href="#catalog" class="btn btn-primary">Browse courses</a>
+                <button type="button" class="btn cp-btn-light" data-open-team>Group &amp; cohort packages</button>
             </div>
         </div>
     </header>
 
-    <main class="courses-main">
+    <main class="cp-main" id="catalog">
         <div class="container">
-            <section class="courses-overview">
-                <div class="overview-card">
-                    <span class="section-kicker"><i class="fas fa-compass"></i> Learning approach</span>
-                    <h2>Courses shaped around clarity, application, and momentum.</h2>
-                    <p>Each course is presented with cleaner structure, stronger visuals, and practical detail so learners can understand the value quickly and take action.</p>
-                    <div class="overview-grid">
-                        <div class="overview-item">
-                            <strong>Career-ready topics</strong>
-                            <span>Skills and habits that connect directly to work, leadership, employability, and entrepreneurship.</span>
-                        </div>
-                        <div class="overview-item">
-                            <strong>Flexible access</strong>
-                            <span>Built for self-paced learning across busy schedules and different career stages.</span>
-                        </div>
-                        <div class="overview-item">
-                            <strong>Practical structure</strong>
-                            <span>Course cards show duration, level, category, pricing, and enrollment clearly.</span>
-                        </div>
-                        <div class="overview-item">
-                            <strong>Room to expand</strong>
-                            <span>The catalog supports richer content, featured courses, and future categories.</span>
-                        </div>
-                    </div>
+            <div class="cp-toolbar">
+                <div>
+                    <h2>Course catalogue</h2>
+                    <p class="cp-count" id="courseCount" aria-live="polite">Loading courses…</p>
                 </div>
+                <div class="cp-filters" id="formatFilters" role="group" aria-label="Filter by format" hidden></div>
+            </div>
 
-                <aside class="overview-stats">
-                    <span class="section-kicker"><i class="fas fa-chart-simple"></i> Catalog snapshot</span>
-                    <div class="stat-grid">
-                        <div class="stat-card">
-                            <strong id="courseCount">0</strong>
-                            <span>Published courses</span>
-                        </div>
-                        <div class="stat-card">
-                            <strong id="categoryCount">0</strong>
-                            <span>Categories</span>
-                        </div>
-                        <div class="stat-card">
-                            <strong id="freeCount">0</strong>
-                            <span>Free options</span>
-                        </div>
-                        <div class="stat-card">
-                            <strong>100%</strong>
-                            <span>Self-paced format</span>
-                        </div>
-                    </div>
-                </aside>
-            </section>
-
-            <section class="catalog-section" id="catalog">
-                <div class="catalog-header">
-                    <div>
-                        <span class="section-kicker"><i class="fas fa-book"></i> Course catalog</span>
-                        <h2>Choose the next skill that moves your work forward.</h2>
-                    </div>
-                    <div class="catalog-meta">
-                        <span class="catalog-chip"><i class="fas fa-filter"></i> Curated growth</span>
-                        <span class="catalog-chip"><i class="fas fa-wifi"></i> Learn anywhere</span>
-                    </div>
-                </div>
-
-                <div class="featured-course" id="featuredCourse"></div>
-
-                <div class="courses-grid" id="coursesContainer">
-                    <div class="loading-state">
-                        <i class="fas fa-spinner fa-spin"></i>
-                        <p>Loading current courses...</p>
-                    </div>
-                </div>
-            </section>
+            <div class="cp-grid" id="coursesContainer">
+                <div class="cp-card cp-skeleton" aria-hidden="true"></div>
+                <div class="cp-card cp-skeleton" aria-hidden="true"></div>
+                <div class="cp-card cp-skeleton" aria-hidden="true"></div>
+            </div>
         </div>
     </main>
 
-    <div class="modal course-enroll-modal" id="courseEnrollModal" aria-hidden="true">
-        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="courseEnrollTitle">
-            <button class="close-modal" type="button" aria-label="Close enrollment form" onclick="closeCourseEnrollment()">&times;</button>
-            <h3 id="courseEnrollTitle">Enroll In Course</h3>
-            <p class="modal-subtext" id="courseEnrollSummary">Share your details and the Career Cafe team will follow up.</p>
-            <form id="courseEnrollForm">
+    <section class="cp-cohort" aria-labelledby="cohortTitle">
+        <div class="container cp-cohort-inner">
+            <div>
+                <p class="cp-kicker">Career Strategy &amp; Advancement</p>
+                <h2 id="cohortTitle">Running a programme for a team, professional group or university cohort?</h2>
+                <p>We deliver structured career programmes with career assessments, facilitated strategy sessions, positioning and networking tools, and a personal action plan for every participant.</p>
+            </div>
+            <button type="button" class="btn btn-primary" data-open-team>Ask about group packages</button>
+        </div>
+    </section>
+
+    <div class="cp-modal" id="courseEnrollModal" hidden>
+        <div class="cp-modal-panel" role="dialog" aria-modal="true" aria-labelledby="courseEnrollTitle">
+            <button class="cp-modal-close" type="button" aria-label="Close enrolment form" data-close>&times;</button>
+            <p class="cp-kicker">Enrolment</p>
+            <h3 id="courseEnrollTitle">Enrol in course</h3>
+            <p class="cp-modal-summary" id="courseEnrollSummary"></p>
+            <form id="courseEnrollForm" class="cp-form" novalidate>
                 <input type="hidden" id="courseEnrollCourse">
-                <div class="form-row">
-                    <input type="text" id="courseEnrollName" placeholder="Full name" autocomplete="name" required>
-                    <input type="email" id="courseEnrollEmail" placeholder="Email address" autocomplete="email" required>
+                <div class="cp-form-row">
+                    <label>Full name *<input type="text" id="courseEnrollName" autocomplete="name" required></label>
+                    <label>Email *<input type="email" id="courseEnrollEmail" autocomplete="email" required></label>
                 </div>
-                <div class="form-row">
-                    <input type="tel" id="courseEnrollPhone" placeholder="Phone number" autocomplete="tel">
-                    <select id="courseEnrollLevel">
-                        <option value="">Career level</option>
-                        <option value="Student">Student</option>
-                        <option value="Entry-level">Entry-level</option>
-                        <option value="Mid-level">Mid-level</option>
-                        <option value="Senior">Senior</option>
-                        <option value="Entrepreneur">Entrepreneur</option>
-                    </select>
+                <div class="cp-form-row">
+                    <label>Phone<input type="tel" id="courseEnrollPhone" autocomplete="tel"></label>
+                    <label>Career level
+                        <select id="courseEnrollLevel">
+                            <option value="">Select</option>
+                            <option value="Student">Student</option>
+                            <option value="Entry-level">Entry-level</option>
+                            <option value="Mid-level">Mid-level</option>
+                            <option value="Senior">Senior</option>
+                            <option value="Entrepreneur">Entrepreneur</option>
+                        </select>
+                    </label>
                 </div>
-                <div class="form-checkbox">
-                    <label><input type="checkbox" id="courseEnrollUpdates" checked> Send me course updates and related Career Cafe opportunities.</label>
-                </div>
-                <div class="modal-actions">
-                    <button type="button" class="btn btn-secondary" onclick="closeCourseEnrollment()">Cancel</button>
-                    <button type="submit" class="btn btn-primary" id="courseEnrollSubmit"><i class="fas fa-paper-plane"></i> Submit Enrollment</button>
+                <label class="cp-check"><input type="checkbox" id="courseEnrollUpdates" checked> Send me course updates and related Career Café opportunities.</label>
+                <div class="cp-form-actions">
+                    <button type="button" class="btn btn-secondary" data-close>Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="courseEnrollSubmit">Submit enrolment</button>
                 </div>
             </form>
         </div>
     </div>
 
-    <div class="form-toast" id="courseFormToast" role="status" aria-live="polite"></div>
+    <div class="cp-modal" id="teamModal" hidden>
+        <div class="cp-modal-panel cp-modal-wide" role="dialog" aria-modal="true" aria-labelledby="teamTitle">
+            <button class="cp-modal-close" type="button" aria-label="Close group enquiry form" data-close>&times;</button>
+            <p class="cp-kicker">Career Strategy &amp; Advancement</p>
+            <h3 id="teamTitle">Ask about a group or cohort programme</h3>
+            <p class="cp-modal-summary">Tell us about your group and we will send a proposal with options and pricing.</p>
+            <form id="teamForm" class="cp-form" novalidate>
+                <div class="cp-form-row">
+                    <label>Full name *<input type="text" id="teamName" autocomplete="name" required></label>
+                    <label>Work email *<input type="email" id="teamEmail" autocomplete="email" required></label>
+                </div>
+                <div class="cp-form-row">
+                    <label>Organisation *<input type="text" id="teamOrg" autocomplete="organization" required></label>
+                    <label>Phone<input type="tel" id="teamPhone" autocomplete="tel"></label>
+                </div>
+                <div class="cp-form-row cp-form-row-3">
+                    <label>Group type
+                        <select id="teamType">
+                            <option value="Company or NGO team">Company or NGO team</option>
+                            <option value="Professional group">Professional group</option>
+                            <option value="University cohort">University cohort</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </label>
+                    <label>Group size
+                        <select id="teamSize">
+                            <option value="5-15">5–15</option>
+                            <option value="16-30">16–30</option>
+                            <option value="31-60">31–60</option>
+                            <option value="60+">60+</option>
+                        </select>
+                    </label>
+                    <label>Preferred format
+                        <select id="teamFormat">
+                            <option value="No preference">No preference</option>
+                            <option value="Live online">Live online</option>
+                            <option value="In-person">In-person</option>
+                            <option value="Hybrid">Hybrid</option>
+                        </select>
+                    </label>
+                </div>
+                <label>What would you like the programme to achieve?<textarea id="teamMessage" rows="4" placeholder="Goals, preferred dates, topics or courses you are interested in."></textarea></label>
+                <label class="cp-check"><input type="checkbox" id="teamConsent" checked> I agree to Career Café contacting me about this enquiry.</label>
+                <div class="cp-form-actions">
+                    <button type="button" class="btn btn-secondary" data-close>Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="teamSubmit">Send enquiry</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="cp-toast" id="courseFormToast" role="status" aria-live="polite" hidden></div>
 
     <footer class="site-footer">
         <div class="container">
             <div class="site-footer-top">
                 <div class="site-footer-brand">
                     <a href="index.html" class="site-footer-mark">
-                        <img src="careerLogoNew.png" alt="Career Cafe Logo">
+                        <img src="careerLogoNew.png" alt="Career Café Logo">
                         <span class="site-footer-mark-text">
-                            <strong>Career Cafe</strong>
-                            <span>Build With Purpose</span>
+                            <strong>Career Café</strong>
+                            <span>Build a career with purpose</span>
                         </span>
                     </a>
-                    <p class="site-footer-copy">Self-paced learning, practical guidance, and career-building support for professionals who want growth with clarity.</p>
+                    <p class="site-footer-copy">Professional development, corporate training and workforce research for individuals and institutions across Africa.</p>
                 </div>
                 <div>
                     <h3 class="site-footer-title">Explore</h3>
                     <ul class="site-footer-links">
                         <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#solution">Services</a></li>
                         <li><a href="articles.html">Articles</a></li>
-                        <li><a href="courses.html">Courses</a></li>
                         <li><a href="index.html#events">Events</a></li>
                     </ul>
                 </div>
@@ -197,271 +207,316 @@
                 <div>
                     <h3 class="site-footer-title">Follow</h3>
                     <div class="site-footer-socials">
-                        <a href="https://www.linkedin.com/in/the-career-café-africa-a63269370?utm_source=share_via&utm_content=profile&utm_medium=member_ios" class="site-footer-social" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.linkedin.com/in/the-career-café-africa-a63269370" class="site-footer-social" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                         <a href="https://whatsapp.com/channel/0029Vb6zUUTDeON0FtpHPW2P" class="site-footer-social" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                         <a href="https://www.instagram.com/thecareercafeafrica?igsh=M2wyendibDhuNHI0&utm_source=qr" class="site-footer-social" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
             </div>
             <div class="site-footer-bottom">
-                <p>&copy; 2026 Career Cafe. All rights reserved.</p>
-                <p class="site-footer-tagline">Learning that fits your pace, purpose, and passion.</p>
+                <p>&copy; 2026 Career Café Africa. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <script>
+    (function () {
         const API_BASE = 'https://careercafe-backend-j998.onrender.com';
-        const FALLBACK_IMAGES = [
-            'images/8Z9A1740.jpg',
-            'images/345A4619.jpg',
-            'images/8Z9A1636.jpg',
-            'images/345A4668.jpg'
+        const DEFAULT_FORMAT = 'Self-paced';
+        const $ = id => document.getElementById(id);
+        const grid = $('coursesContainer');
+        let openModalEl = null;
+        let courses = [];
+        let activeFormat = 'All';
+        let lastTrigger = null;
+
+        const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+        const keyOf = course => String(course.id ?? course.slug ?? course.title ?? '');
+        const formatOf = course => (course.format || '').trim() || DEFAULT_FORMAT;
+        const priceOf = course => {
+            if (course.isFree === true) return 'Free';
+            if (course.price == null || course.price === '') return 'On request';
+            const amount = Number(course.price);
+            if (!Number.isFinite(amount)) return 'On request';
+            return amount === 0 ? 'Free' : `KES ${amount.toLocaleString('en-KE')}`;
+        };
+
+        /* Background photos: a real imageUrl from admin wins (placeholder services are ignored);
+           otherwise match the course topic, avoiding repeats, then fall back to the rotation. */
+        const IMG = 'images/courses/';
+        const DEFAULT_IMAGE = 'learning-together.jpg';
+        const PLACEHOLDER = /placehold\.co|placeholder\.com|via\.placeholder|dummyimage|placehold\.it|picsum\.photos/i;
+        const TOPIC_IMAGES = [
+            [/inclusi|disabilit|accessib/i, 'inclusion.jpg'],
+            [/women|girls/i, 'women-stem.jpg'],
+            [/health|medic|clinic|nurs/i, 'public-health.jpg'],
+            [/\bstem\b|science|engineer|math|research/i, 'women-stem.jpg'],
+            [/\b(ai|digital|tech|data|software|cyber)/i, 'digital-tech.jpg'],
+            [/youth|young|student|graduate/i, 'collaboration.jpg'],
+            [/lead|manag|executive/i, 'leadership-team.jpg'],
+            [/speak|present|communicat|pitch/i, 'public-speaking.jpg'],
+            [/well|hr\b|human|organi[sz]ation|culture|retention/i, 'workplace-wellbeing.jpg'],
+            [/brand|linkedin|cv|resume|interview|career|job/i, 'career-professional.jpg'],
+            [/entrepreneur|strategy|plan|business|startup/i, 'strategy-planning.jpg'],
+            [/future|work|skills/i, 'future-of-work.jpg'],
+            [/team|collaborat/i, 'collaboration.jpg']
         ];
-        let currentCourses = [];
-
-        async function loadCourses() {
-            const container = document.getElementById('coursesContainer');
-            const featuredContainer = document.getElementById('featuredCourse');
-            try {
-                const response = await fetch(`${API_BASE}/api/courses`);
-                if (!response.ok) throw new Error(`HTTP ${response.status}`);
-                const courses = await response.json();
-                const publishedCourses = Array.isArray(courses) ? courses.filter(course => course && course.published !== false) : [];
-                currentCourses = publishedCourses;
-                updateStats(publishedCourses);
-                if (!publishedCourses.length) {
-                    featuredContainer.classList.remove('active');
-                    featuredContainer.innerHTML = '';
-                    container.innerHTML = `
-                        <div class="no-courses">
-                            <i class="fas fa-book-open" style="font-size: 2rem; color: var(--primary);"></i>
-                            <p>No published courses are available yet. Check back soon for fresh learning opportunities.</p>
-                            <a href="index.html#contact" class="ghost-btn">Ask About Upcoming Courses</a>
-                        </div>`;
-                    return;
-                }
-                const [featuredCourse, ...remainingCourses] = publishedCourses;
-                renderFeaturedCourse(featuredCourse);
-                container.innerHTML = (remainingCourses.length ? remainingCourses : [featuredCourse]).map((course, index) => renderCourseCard(course, index + 1)).join('');
-            } catch (error) {
-                featuredContainer.classList.remove('active');
-                featuredContainer.innerHTML = '';
-                container.innerHTML = `
-                    <div class="error-message">
-                        <i class="fas fa-exclamation-circle" style="font-size: 2rem; color: var(--primary);"></i>
-                        <p>Unable to load courses right now. Please check your connection and try again.</p>
-                        <button onclick="location.reload()" class="retry-btn">Retry</button>
-                    </div>`;
-            }
+        const ROTATION = [DEFAULT_IMAGE, 'training-session.jpg', 'future-of-work.jpg', 'workshop-room.jpg', 'collaboration.jpg', 'leadership-team.jpg', 'career-professional.jpg', 'strategy-planning.jpg', 'digital-tech.jpg', 'public-speaking.jpg'];
+        function imageFor(course, index, used) {
+            const url = (course.imageUrl || '').trim();
+            if (url && !PLACEHOLDER.test(url) && /^(https?:)?\/\/|^images\//.test(url)) return url;
+            const text = `${course.title || ''} ${course.category || ''}`;
+            const matches = TOPIC_IMAGES.filter(([re]) => re.test(text)).map(([, file]) => file);
+            const pick = matches.find(file => !used.has(file))
+                || ROTATION.find(file => !used.has(file))
+                || ROTATION[index % ROTATION.length];
+            used.add(pick);
+            return IMG + pick;
         }
 
-        function updateStats(courses) {
-            document.getElementById('courseCount').textContent = courses.length;
-            document.getElementById('categoryCount').textContent = new Set(courses.map(course => normalizeText(course.category)).filter(Boolean)).size;
-            document.getElementById('freeCount').textContent = courses.filter(course => course.isFree || Number(course.price) === 0).length;
-        }
-
-        function renderFeaturedCourse(course) {
-            const featuredContainer = document.getElementById('featuredCourse');
-            const imageUrl = getCourseImage(course, 0);
-            const courseKey = escapeJsString(getCourseKey(course));
-            featuredContainer.classList.add('active');
-            featuredContainer.innerHTML = `
-                <div class="featured-media">
-                    <img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(course.title || 'Featured course')}">
-                    <span class="featured-badge"><i class="fas fa-star"></i> Featured course</span>
-                </div>
-                <div class="featured-content">
-                    <div class="featured-summary">
-                        ${course.category ? `<span class="tag"><i class="fas fa-tag"></i>${escapeHtml(course.category)}</span>` : ''}
-                        ${course.level ? `<span class="tag"><i class="fas fa-signal"></i>${escapeHtml(course.level)}</span>` : ''}
-                        ${course.duration ? `<span class="tag"><i class="fas fa-clock"></i>${escapeHtml(course.duration)}</span>` : ''}
-                    </div>
-                    <h3>${escapeHtml(course.title || 'Untitled course')}</h3>
-                    <p>${escapeHtml(course.description || 'A focused learning experience designed to help you build relevant skills with clarity and momentum.')}</p>
-                    ${course.content ? `<div class="learning-outcomes">${course.content}</div>` : ''}
-                    <div class="course-footer" style="padding:0;">
-                        <div class="course-status">${course.isFree || Number(course.price) === 0 ? 'Open access course' : `KES ${formatPrice(course.price)}`}</div>
-                        <button type="button" class="enroll-btn" onclick="openCourseEnrollment('${escapeAttribute(courseKey)}')">Enroll Now</button>
-                    </div>
-                </div>`;
-        }
-
-        function renderCourseCard(course, displayIndex) {
-            const imageUrl = getCourseImage(course, displayIndex);
-            const courseKey = escapeJsString(getCourseKey(course));
-            const tags = typeof course.tags === 'string' ? course.tags.split(',').map(tag => tag.trim()).filter(Boolean).slice(0, 4) : [];
-            const metaItems = [
-                course.duration ? `<span class="meta-item"><i class="fas fa-clock"></i>${escapeHtml(course.duration)}</span>` : '',
-                course.instructor ? `<span class="meta-item"><i class="fas fa-user-tie"></i>${escapeHtml(course.instructor)}</span>` : '',
-                course.category ? `<span class="meta-item"><i class="fas fa-briefcase"></i>${escapeHtml(course.category)}</span>` : ''
-            ].filter(Boolean).join('');
+        function cardHtml(course, index, used) {
+            const meta = [course.category, course.level].filter(Boolean).map(esc).join(' · ');
             return `
-                <article class="course-card">
-                    <div class="course-visual">
-                        <img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(course.title || 'Course image')}">
-                        <div class="course-overlay">
-                            <span class="course-index">Course ${displayIndex}</span>
-                            <span class="course-price ${course.isFree || Number(course.price) === 0 ? 'free' : ''}">${course.isFree || Number(course.price) === 0 ? 'Free' : `KES ${formatPrice(course.price)}`}</span>
-                        </div>
+                <article class="cp-card">
+                    <img class="cp-card-img" src="${esc(imageFor(course, index, used))}" alt="" loading="lazy" decoding="async">
+                    <div class="cp-card-body">
+                        ${meta ? `<p class="cp-card-meta">${meta}</p>` : ''}
+                        <h3>${esc(course.title || 'Untitled course')}</h3>
+                        <p class="cp-card-desc">${esc(course.description || 'Course details will be available soon.')}</p>
+                        <dl class="cp-facts">
+                            <div><dt>Duration</dt><dd>${esc(course.duration || 'TBC')}</dd></div>
+                            <div><dt>Format</dt><dd>${esc(formatOf(course))}</dd></div>
+                            <div><dt>Price</dt><dd>${esc(priceOf(course))}</dd></div>
+                        </dl>
                     </div>
-                    <div class="course-body">
-                        <div class="course-topline">
-                            <span class="course-category">${course.category ? escapeHtml(course.category) : 'Career growth'}</span>
-                            ${course.level ? `<span class="course-level">${escapeHtml(course.level)}</span>` : ''}
-                        </div>
-                        <h3>${escapeHtml(course.title || 'Untitled course')}</h3>
-                        <p>${escapeHtml(course.description || 'No description available yet.')}</p>
-                    </div>
-                    ${metaItems ? `<div class="course-meta">${metaItems}</div>` : ''}
-                    ${tags.length ? `<div class="course-tags">${tags.map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join('')}</div>` : ''}
-                    ${course.content ? `<div class="learning-outcomes">${course.content}</div>` : ''}
-                    <div class="course-footer">
-                        <div class="course-status">Enrollment available</div>
-                        <button type="button" class="enroll-btn" onclick="openCourseEnrollment('${escapeAttribute(courseKey)}')">Enroll</button>
-                    </div>
+                    <button type="button" class="btn btn-primary cp-enrol" data-course="${esc(keyOf(course))}" aria-label="Enrol in ${esc(course.title || 'this course')}">Enrol now</button>
                 </article>`;
         }
 
-        function getCourseKey(course) {
-            return String(course && (course.id || course.slug || course.title) || '');
+        function renderFilters() {
+            const formats = [...new Set(courses.map(formatOf))];
+            const box = $('formatFilters');
+            if (formats.length < 2) { box.hidden = true; return; }
+            box.hidden = false;
+            box.innerHTML = ['All', ...formats].map(f =>
+                `<button type="button" class="cp-filter" aria-pressed="${f === activeFormat}" data-format="${esc(f)}">${esc(f)}</button>`
+            ).join('');
         }
 
-        function findCourse(courseKey) {
-            return currentCourses.find(course => getCourseKey(course) === String(courseKey));
+        function render() {
+            const list = activeFormat === 'All' ? courses : courses.filter(c => formatOf(c) === activeFormat);
+            $('courseCount').textContent = `${list.length} ${list.length === 1 ? 'course' : 'courses'}${activeFormat === 'All' ? '' : ` · ${activeFormat}`}`;
+            const used = new Set();
+            grid.innerHTML = list.map((course, i) => cardHtml(course, i, used)).join('');
         }
 
-        function openCourseEnrollment(courseKey) {
-            const course = findCourse(courseKey);
-            if (!course) return;
-            document.getElementById('courseEnrollCourse').value = course.title || '';
-            document.getElementById('courseEnrollTitle').textContent = `Enroll In ${course.title || 'Course'}`;
-            document.getElementById('courseEnrollSummary').textContent = `${course.duration || 'Self-paced'}${course.level ? ` - ${course.level}` : ''}${course.category ? ` - ${course.category}` : ''}`;
-            document.getElementById('courseEnrollModal').style.display = 'flex';
-            document.getElementById('courseEnrollModal').setAttribute('aria-hidden', 'false');
+        function renderMessage(text, action) {
+            $('courseCount').textContent = '';
+            grid.innerHTML = `<div class="cp-empty"><p>${text}</p>${action}</div>`;
+        }
+
+        async function loadCourses() {
+            try {
+                const res = await fetch(`${API_BASE}/api/courses`);
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                courses = Array.isArray(data) ? data.filter(c => c && c.published !== false) : [];
+                if (!courses.length) {
+                    renderMessage('New courses are being prepared. Tell us what you would like to learn and we will let you know when enrolment opens.',
+                        '<a href="index.html?service=career#contact" class="btn btn-secondary">Ask about upcoming courses</a>');
+                    return;
+                }
+                renderFilters();
+                render();
+            } catch {
+                renderMessage('We could not load the courses right now. Please check your connection and try again.',
+                    '<button type="button" class="btn btn-secondary" id="retryCourses">Try again</button>');
+                $('retryCourses').addEventListener('click', () => { grid.innerHTML = ''; $('courseCount').textContent = 'Loading courses…'; loadCourses(); });
+            }
+        }
+
+        function openEnrol(course, trigger) {
+            lastTrigger = trigger;
+            $('courseEnrollCourse').value = course.title || '';
+            $('courseEnrollTitle').textContent = `Enrol in ${course.title || 'this course'}`;
+            $('courseEnrollSummary').textContent = [course.duration, formatOf(course), priceOf(course)].filter(Boolean).join(' · ');
+            openModal($('courseEnrollModal'), 'courseEnrollName');
+        }
+
+        function openModal(el, focusId) {
+            openModalEl = el;
+            el.hidden = false;
             document.body.style.overflow = 'hidden';
-            setTimeout(() => document.getElementById('courseEnrollName').focus(), 0);
+            setTimeout(() => $(focusId).focus(), 0);
         }
 
-        function closeCourseEnrollment() {
-            document.getElementById('courseEnrollModal').style.display = 'none';
-            document.getElementById('courseEnrollModal').setAttribute('aria-hidden', 'true');
+        function closeModal() {
+            if (!openModalEl) return;
+            openModalEl.hidden = true;
+            openModalEl = null;
             document.body.style.overflow = '';
+            lastTrigger?.focus();
+        }
+        const closeEnrol = closeModal;
+
+        let toastTimer;
+        function toast(message, isError) {
+            const el = $('courseFormToast');
+            el.textContent = message;
+            el.classList.toggle('is-error', Boolean(isError));
+            el.hidden = false;
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => { el.hidden = true; }, 5000);
         }
 
-        function showCourseToast(message, error) {
-            const toast = document.getElementById('courseFormToast');
-            toast.textContent = message;
-            toast.classList.toggle('error', Boolean(error));
-            toast.style.display = 'block';
-            setTimeout(() => { toast.style.display = 'none'; }, 4500);
-        }
-
-        async function submitCourseEnrollment(event) {
+        async function submitEnrol(event) {
             event.preventDefault();
-            const fullName = document.getElementById('courseEnrollName').value.trim();
-            const email = document.getElementById('courseEnrollEmail').value.trim();
-            const phone = document.getElementById('courseEnrollPhone').value.trim();
-            const careerLevel = document.getElementById('courseEnrollLevel').value;
-            const selectedCourse = document.getElementById('courseEnrollCourse').value;
-            const acceptsUpdates = document.getElementById('courseEnrollUpdates').checked;
-            if (!fullName || !email || !selectedCourse) {
-                showCourseToast('Please fill in your name and email.', true);
+            const fullName = $('courseEnrollName').value.trim();
+            const email = $('courseEnrollEmail').value.trim();
+            const course = $('courseEnrollCourse').value;
+            if (!fullName || !/^\S+@\S+\.\S+$/.test(email) || !course) {
+                toast('Please add your name and a valid email address.', true);
                 return;
             }
-
-            const submitBtn = document.getElementById('courseEnrollSubmit');
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+            const btn = $('courseEnrollSubmit');
+            btn.disabled = true;
+            btn.textContent = 'Submitting…';
             try {
-                const response = await fetch(`${API_BASE}/api/memberships`, {
+                const res = await fetch(`${API_BASE}/api/memberships`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
                         fullName,
                         email,
-                        phone,
-                        careerLevel,
-                        membershipPlan: `Course enrollment: ${selectedCourse}`,
-                        acceptsUpdates
+                        phone: $('courseEnrollPhone').value.trim(),
+                        careerLevel: $('courseEnrollLevel').value,
+                        membershipPlan: `Course enrollment: ${course}`,
+                        acceptsUpdates: $('courseEnrollUpdates').checked
                     })
                 });
-                if (!response.ok) throw new Error(`HTTP ${response.status}`);
-                document.getElementById('courseEnrollForm').reset();
-                closeCourseEnrollment();
-                showCourseToast('Enrollment request received. Career Cafe will follow up shortly.');
-            } catch (error) {
-                showCourseToast('Enrollment failed. Please try again or contact careercafeke@gmail.com.', true);
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                $('courseEnrollForm').reset();
+                closeEnrol();
+                toast('Enrolment request received. The Career Café team will follow up shortly.');
+            } catch {
+                toast('Enrolment failed. Please try again or email careercafeke@gmail.com.', true);
             } finally {
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Enrollment';
+                btn.disabled = false;
+                btn.textContent = 'Submit enrolment';
             }
         }
 
-        function getCourseImage(course, index) {
-            const explicitImage = sanitizeUrl(course && course.imageUrl);
-            return explicitImage || FALLBACK_IMAGES[index % FALLBACK_IMAGES.length];
-        }
-
-        function sanitizeUrl(url) {
-            if (!url || typeof url !== 'string') return '';
+        async function submitTeam(event) {
+            event.preventDefault();
+            const fullName = $('teamName').value.trim();
+            const email = $('teamEmail').value.trim();
+            const organization = $('teamOrg').value.trim();
+            if (!fullName || !/^\S+@\S+\.\S+$/.test(email) || !organization) {
+                toast('Please add your name, a valid email and your organisation.', true);
+                return;
+            }
+            const details = [
+                `Group type: ${$('teamType').value}`,
+                `Group size: ${$('teamSize').value}`,
+                `Preferred format: ${$('teamFormat').value}`
+            ].join('\n');
+            const note = $('teamMessage').value.trim();
+            const btn = $('teamSubmit');
+            btn.disabled = true;
+            btn.textContent = 'Sending…';
             try {
-                const parsed = new URL(url, window.location.origin);
-                if (parsed.protocol === 'http:' || parsed.protocol === 'https:') return parsed.href;
-            } catch (error) {
-                return '';
+                const res = await fetch(`${API_BASE}/api/partnerships`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        fullName,
+                        email,
+                        organization,
+                        phone: $('teamPhone').value.trim(),
+                        partnershipType: 'Service enquiry: Career Strategy & Advancement (group programme)',
+                        message: note ? `${details}\n\n${note}` : details,
+                        consentsContact: $('teamConsent').checked
+                    })
+                });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                $('teamForm').reset();
+                closeModal();
+                toast('Thank you. We will be in touch with a group programme proposal.');
+            } catch {
+                toast('Sending failed. Please try again or email careercafeke@gmail.com.', true);
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Send enquiry';
             }
-            return '';
         }
 
-        function normalizeText(value) {
-            return typeof value === 'string' ? value.trim().toLowerCase() : '';
-        }
-
-        function escapeHtml(text) {
-            if (text === null || text === undefined) return '';
-            const div = document.createElement('div');
-            div.textContent = String(text);
-            return div.innerHTML;
-        }
-
-        function escapeAttribute(text) {
-            return escapeHtml(text).replace(/"/g, '&quot;');
-        }
-
-        function escapeJsString(text) {
-            return String(text).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
-        }
-
-        function formatPrice(price) {
-            const numericPrice = Number(price);
-            if (!Number.isFinite(numericPrice) || numericPrice <= 0) return '0';
-            return numericPrice.toLocaleString('en-KE');
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            loadCourses();
-            document.getElementById('courseEnrollForm').addEventListener('submit', submitCourseEnrollment);
-            document.getElementById('courseEnrollModal').addEventListener('click', event => {
-                if (event.target.id === 'courseEnrollModal') closeCourseEnrollment();
-            });
-            const hamburger = document.getElementById('hamburger');
-            const navMenu = document.getElementById('nav-menu');
-            hamburger.addEventListener('click', () => {
-                hamburger.classList.toggle('active');
-                navMenu.classList.toggle('active');
-            });
-            navMenu.addEventListener('click', event => {
-                if (!event.target.closest('a')) return;
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-            });
+        grid.addEventListener('error', event => {
+            const img = event.target;
+            if (img.classList?.contains('cp-card-img') && !img.dataset.fallback) {
+                img.dataset.fallback = '1';
+                img.src = IMG + DEFAULT_IMAGE;
+            }
+        }, true);
+        grid.addEventListener('click', event => {
+            const btn = event.target.closest('.cp-enrol');
+            if (!btn) return;
+            const course = courses.find(c => keyOf(c) === btn.dataset.course);
+            if (course) openEnrol(course, btn);
         });
+        $('formatFilters').addEventListener('click', event => {
+            const btn = event.target.closest('.cp-filter');
+            if (!btn) return;
+            activeFormat = btn.dataset.format;
+            renderFilters();
+            render();
+        });
+        document.querySelectorAll('.cp-modal').forEach(el => el.addEventListener('click', event => {
+            if (event.target === el || event.target.closest('[data-close]')) closeModal();
+        }));
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') closeModal();
+        });
+        document.querySelectorAll('[data-open-team]').forEach(btn => btn.addEventListener('click', () => {
+            lastTrigger = btn;
+            openModal($('teamModal'), 'teamName');
+        }));
+        $('teamForm').addEventListener('submit', submitTeam);
+        $('courseEnrollForm').addEventListener('submit', submitEnrol);
+
+        /* Navigation */
+        const hamburger = $('hamburger');
+        const navMenu = $('nav-menu');
+        hamburger.addEventListener('click', () => {
+            const open = navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active', open);
+            hamburger.setAttribute('aria-expanded', String(open));
+        });
+        navMenu.addEventListener('click', event => {
+            if (!event.target.closest('a') || event.target.closest('.nav-dropdown > a')) return;
+            navMenu.classList.remove('active');
+            hamburger.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
+        });
+        const dropdown = document.querySelector('.nav-dropdown');
+        const dropdownLink = dropdown.querySelector(':scope > a');
+        dropdownLink.addEventListener('click', event => {
+            event.preventDefault();
+            dropdownLink.setAttribute('aria-expanded', String(dropdown.classList.toggle('open')));
+        });
+        document.addEventListener('click', event => {
+            if (!dropdown.contains(event.target)) {
+                dropdown.classList.remove('open');
+                dropdownLink.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        loadCourses();
+    })();
     </script>
+
     <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
         <a href="index.html"><i class="fas fa-house" aria-hidden="true"></i><span>Home</span></a>
-        <a href="index.html#about"><i class="fas fa-circle-info" aria-hidden="true"></i><span>About</span></a>
+        <a href="index.html#solution"><i class="fas fa-layer-group" aria-hidden="true"></i><span>Services</span></a>
         <a href="#catalog"><i class="fas fa-book-open" aria-hidden="true"></i><span>Courses</span></a>
         <a href="articles.html"><i class="fas fa-newspaper" aria-hidden="true"></i><span>Articles</span></a>
         <a href="index.html#contact"><i class="fas fa-envelope" aria-hidden="true"></i><span>Contact</span></a>

@@ -99,7 +99,8 @@
         const SITE_LINKS = [
             ['index.html', 'Home', 'fa-house'],
             ['index.html#about', 'About us', 'fa-circle-info'],
-            ['africa-future-work-reset.html', 'Masterclass', 'fa-star'],
+            // Masterclass postponed (Dec 2026): hidden from the menu. Restore by uncommenting.
+            // ['africa-future-work-reset.html', 'Masterclass', 'fa-star'],
             ['future-of-work-africa.html', 'Future of Work', 'fa-route'],
             ['career-conversations.html', 'Career Conversations', 'fa-microphone'],
             ['courses.html', 'Courses', 'fa-book-open'],

@@ -87,7 +87,7 @@ opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .4s va
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#team">Team</a></li>
                 <li><a href="future-of-work-africa.html">Future of Work</a></li>
-                <li><a href="https://careercafe.co.ke/africa-future-work-reset.html" target="_blank" rel="noopener">Masterclass</a></li>
+                <!-- Masterclass postponed (Dec 2026): link hidden. Restore by uncommenting. <li><a href="https://careercafe.co.ke/africa-future-work-reset.html" target="_blank" rel="noopener">Masterclass</a></li> -->
                 <li><a href="#solution">Services</a></li>
                 <li class="nav-dropdown"><a href="#articles" aria-haspopup="true" aria-expanded="false">Publications</a><ul class="nav-submenu"><li><a href="#articles">Articles</a></li><li><a href="#articles" data-pub-tab="videos">Videos</a></li><li><a href="#events">Events</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reportsDialog" id="reportsNavLink">Reports</a></li></ul></li>
                 <li><a href="#partners">Partners</a></li>
@@ -589,7 +589,7 @@ opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .4s va
                         <li><a href="#solution">Services</a></li>
                         <li><a href="#events">Events</a></li>
                         <li><a href="future-of-work-africa.html">Future of Work</a></li>
-                        <li><a href="https://careercafe.co.ke/africa-future-work-reset.html" target="_blank" rel="noopener">Masterclass</a></li>
+                        <!-- Masterclass postponed (Dec 2026): link hidden. Restore by uncommenting. <li><a href="https://careercafe.co.ke/africa-future-work-reset.html" target="_blank" rel="noopener">Masterclass</a></li> -->
                         <li><a href="articles.html">Publications</a></li>
                     </ul>
                 </div>
@@ -1378,6 +1378,9 @@ opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .4s va
         });
     </script>
 
+    <!-- Masterclass postponed (Dec 2026): the promo pop-up is switched off. A <template> is never shown and its
+         script never runs. To bring it back, remove the <template> wrapper. -->
+    <template id="afwr-postponed">
     <aside class="afwr" id="afwr" role="dialog" aria-label="The VALUE Global Career Masterclass">
         <button class="afwr-x" id="afwrClose" type="button" aria-label="Minimise announcement">&times;</button>
         <span class="afwr-kick"><i></i>Virtual masterclass announcement</span>
@@ -1417,6 +1420,7 @@ opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .4s va
         setTimeout(function () { if (isMin()) P.classList.add('show'); else open(); }, 2500);
     })();
     </script>
+    </template>
     <script src="./fixes.js"></script>
 <script>
 (function(){var els=document.querySelectorAll('.ab-r');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
@@ -1450,6 +1454,6 @@ f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+f.dataset.vid
 </nav>
 <script src="./mobile-nav.js"></script>
 <script src="analytics.js" defer></script>
-<script src="./support.js"></script>
+<!-- Masterclass postponed (Dec 2026): support chat and FAQ (all about the masterclass) switched off. Restore by uncommenting. <script src="./support.js"></script> -->
 </body>
 </html>
